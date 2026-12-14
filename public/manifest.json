@@ -1,0 +1,24 @@
+{
+  "name": "Im Cold Call Agent",
+  "short_name": "Cold Call Agent",
+  "description": "Italian-first / English AI Cold Calling Agent powered by Gemini & Retell AI (+39 351 060 9144)",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#2563EB",
+  "background_color": "#2563EB",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
